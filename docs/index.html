@@ -11,7 +11,7 @@
 <meta property="og:url" content="https://cksdncksdn83-eng.github.io/Zelda-Another-World/">
 <meta name="theme-color" content="#120f20">
 <link rel="canonical" href="https://cksdncksdn83-eng.github.io/Zelda-Another-World/">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=trailer">
 </head>
 <body>
 <header>
@@ -25,7 +25,15 @@
 <h1><span>젤다의전설</span> 어나더월드</h1>
 <p>「신들의 트라이포스」의 하이랄에서 친구들과 대결을 펼쳐 보세요. 폭탄을 던져 길을 막거나, 보물상자를 먼저 열어 전투를 유리하게 이끌 수 있습니다.</p>
 </div>
+<div class="trailer" id="trailer">
+<div class="player">
+<a class="poster" href="https://youtu.be/ujz1lvZ7vOs" aria-label="어나더월드 홍보 영상 재생">
 <img src="images/title.webp" width="1024" height="576" alt="The Legend of Zelda: Another World 타이틀 화면" fetchpriority="high">
+<span><svg width="17" height="17" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M3 1L15 8L3 15Z"/></svg> 홍보 영상 재생</span>
+</a>
+</div>
+<a class="youtube" href="https://youtu.be/ujz1lvZ7vOs" target="_blank" rel="noopener">YouTube에서 보기 ↗</a>
+</div>
 </div>
 </header>
 <main>
@@ -87,6 +95,19 @@
 <footer><div><a href="https://www.youtube.com/@박군의게임노트">박군의 게임노트 YouTube ↗</a><a href="https://github.com/cksdncksdn83-eng/Zelda-HD-Korean">젤다의 전설 HD 한글패치 ↗</a></div></footer>
 <dialog aria-label="게임 화면 확대"><button type="button" aria-label="닫기">×</button><img alt=""></dialog>
 <script>
+const poster=document.querySelector('.poster')
+poster.addEventListener('click',event=>{
+ if(event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return
+ event.preventDefault()
+ const frame=document.createElement('iframe')
+ frame.src='https://www.youtube-nocookie.com/embed/ujz1lvZ7vOs?autoplay=1&playsinline=1&rel=0'
+ frame.title='젤다의전설 어나더월드 홍보 영상'
+ frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'
+ frame.allowFullscreen=true
+ frame.referrerPolicy='strict-origin-when-cross-origin'
+ poster.replaceWith(frame)
+ frame.focus({preventScroll:true})
+})
 const panel=document.querySelector('dialog'), large=panel.querySelector('img')
 if(panel.showModal) document.querySelectorAll('.gallery a').forEach(a=>a.addEventListener('click',e=>{
  if(e.ctrlKey || e.metaKey || e.shiftKey) return

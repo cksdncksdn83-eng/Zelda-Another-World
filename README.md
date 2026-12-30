@@ -8,7 +8,11 @@ Gamemaker19의 「Zelda Battle Royale」을 바탕으로 한글화하고, 폭탄
 
 > **현재 베타 테스트 중입니다.** 테스트가 끝나면 이 저장소의 Releases에서 Windows용 게임 파일을 공개할 예정입니다.
 
-[게임 화면과 소개 페이지 보기](https://cksdncksdn83-eng.github.io/Zelda-Another-World/)
+## 홍보 영상
+
+[![젤다의전설 어나더월드 홍보 영상 재생](docs/images/title.webp)](https://youtu.be/ujz1lvZ7vOs)
+
+[▶ YouTube에서 홍보 영상 보기](https://youtu.be/ujz1lvZ7vOs) · [게임 화면과 소개 페이지 보기](https://cksdncksdn83-eng.github.io/Zelda-Another-World/)
 
 ## 주요 게임 모드
 
