@@ -93,7 +93,14 @@ footer div{flex-direction:column;align-items:flex-start}
 @media(max-width:760px){.trailer{max-width:520px;margin-bottom:8px}}
 @media(max-width:480px){.poster span{font-size:13px;gap:4px;margin-top:6px}.poster time{font-size:12px}.poster svg{width:11px}.poster img{border-radius:5px}}
 @media(max-width:350px){.poster span{font-size:12px;gap:3px}.poster time{font-size:11px}}
-.download{display:flex;align-items:center;gap:28px;margin:26px 0 42px;padding:22px 24px;background:#fff4da;border:1px solid #edcf92;color:#44282a;font-size:15px;border-radius:10px}
+.download{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:26px 0 42px;color:#44282a;font-size:15px}
+.platform{text-align:center;padding:20px;background:#fff4da;border:1px solid #edcf92;border-radius:10px;scroll-margin:16px}
+.platform .get{width:100%;margin-bottom:15px}
+#android{color:#163d33;background:#e4f6ec;border-color:#9ecfb5}
+#android a:not(.get){color:#14523d}
+#android .get{color:#fff;background:#126047;box-shadow:0 3px 0 #093c30}
+#android .get:is(:hover,:focus-visible){background:#147456}
+.gallery h3 small{font-size:13px;color:var(--muted);font-weight:500;letter-spacing:0}
 .download a:not(.get){color:#692557;font-weight:600}
 .get{display:inline-flex;align-items:center;justify-content:center;gap:10px;color:#fff;background:#662149;text-decoration:none;border-radius:8px;padding:13px 24px;font-size:18px;line-height:1.5;font-weight:700;box-shadow:0 3px 0 #39122b}
 .get:hover,.get:focus-visible{background:#822952}
@@ -103,17 +110,5 @@ details{padding:14px 18px;background:#f5f6f9;border-radius:6px}
 summary{cursor:pointer;font-weight:700}
 details p{padding-top:10px}
 code{font-size:.92em;overflow-wrap:anywhere}
-@media(max-width:760px){.download{margin:18px 0 28px;flex-direction:column;text-align:center;padding:15px;gap:12px;font-size:14px}.get{width:100%;font-size:17px}.download div{line-height:2}}
-@media(prefers-color-scheme:dark){.download{color:#ffedcb;background:#30242d;border-color:#6c5140}.download a:not(.get){color:#ffda91}.get{background:#ffd68e;color:#321c26;box-shadow:0 3px 0 #a97346}.get:hover,.get:focus-visible{background:#fff0ca}details{background:#272535}}
-.download .get,.download>div:first-of-type{flex-shrink:0}
-.android-status{margin-left:auto;padding-left:24px;border-left:1px solid #b990665c;max-width:360px;line-height:1.6}
-.android-status strong{display:flex;align-items:center;gap:7px;margin-bottom:5px;font-size:17px}
-.android-status span{color:#155541;background:#d6efde;padding:2px 9px;border-radius:5px;font-size:13px}
-@media(max-width:980px){
-.download{flex-wrap:wrap}
-.download .android-status{flex-basis:100%;max-width:none;padding:14px 0 0;border-left:0;border-top:1px solid #b990665c;line-height:1.6}
-}
-@media(max-width:760px){
-.download .android-status{flex-basis:auto;width:100%;padding-inline:4px}
-.android-status strong{justify-content:center}
-}
+@media(max-width:760px){.download{grid-template-columns:1fr;margin:18px 0 28px;gap:12px;font-size:14px}.platform{padding:14px 12px}.get{font-size:17px}.platform .get{margin-bottom:12px}.platform div{line-height:1.9}}
+@media(prefers-color-scheme:dark){.download{color:#ffedcb}.platform{background:#30242d;border-color:#6c5140}#android{color:#e8fff4;background:#142e2a;border-color:#376d5c}#android a:not(.get){color:#96e7c2}#android .get{background:#8ce1b9;color:#102921;box-shadow:0 3px 0 #4b9376}#android .get:is(:hover,:focus-visible){background:#c2f5de}.download a:not(.get){color:#ffda91}.get{background:#ffd68e;color:#321c26;box-shadow:0 3px 0 #a97346}.get:hover,.get:focus-visible{background:#fff0ca}details{background:#272535}}

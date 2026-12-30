@@ -1,4 +1,4 @@
-# 젤다의전설 어나더월드 v0.62 베타
+# 젤다의전설 어나더월드 · Windows & Android
 
 The Legend of Zelda: Another World
 
@@ -9,10 +9,10 @@ Gamemaker19의 「Zelda Battle Royale」을 바탕으로 한글화하고, 폭탄
 **[⬇ Windows 64비트용 v0.62 베타 빌드 16 다운로드 (ZIP · 약 143 MB)](https://github.com/cksdncksdn83-eng/Zelda-Another-World/releases/download/v0.62-beta/AnotherWorld_v0.62_Beta_Win64.zip)**  
 [릴리스 노트와 파일 확인](https://github.com/cksdncksdn83-eng/Zelda-Another-World/releases/tag/v0.62-beta) · [버그 제보](https://github.com/cksdncksdn83-eng/Zelda-Another-World/issues)
 
-**📱 Android판 · 검수 중**  
-검수가 끝나면 이곳과 [공식 홈페이지](https://cksdncksdn83-eng.github.io/Zelda-Another-World/#download)에 APK 다운로드 링크를 올리겠습니다.
+**[⬇ Android 0.62.6 테스트판 다운로드 (APK · 약 98 MB)](https://github.com/cksdncksdn83-eng/Zelda-Another-World/releases/download/android-v0.62.6/AnotherWorld-Android-0.62.6.apk)**  
+Android 8.0 이상 · 64비트 ARM　[설치 방법](#android-install) · [한국어 조작법](https://github.com/cksdncksdn83-eng/Zelda-Another-World/releases/download/android-v0.62.6/AnotherWorld-Android-0.62.6-controls-ko.txt) · [릴리스 노트](https://github.com/cksdncksdn83-eng/Zelda-Another-World/releases/tag/android-v0.62.6)
 
-> **Windows 통신대전 안내**　통신 모드에서 방장과 참가자 모두 ‘v0.62 Beta · 16’이 표시되는지 확인하세요. 버전이 다르면 같은 ZIP을 받아 업데이트하세요. 별도 서버를 운영한다면 서버도 같은 빌드로 맞춰 주세요.
+> **통신대전 안내**　Android 0.62.6과 Windows v0.62 베타 빌드 16은 같은 통신 버전(0.62-beta.16)을 사용합니다. 별도 서버를 운영한다면 서버도 같은 버전으로 맞춰 주세요.
 
 ## 홍보 영상
 
@@ -34,8 +34,8 @@ Gamemaker19의 「Zelda Battle Royale」을 바탕으로 한글화하고, 폭탄
 - **폭탄대전** — 폭탄을 놓거나 던져 상대의 퇴로를 막고, 연쇄 폭발로 승부를 결정하세요.
 - **배틀로얄** — 지도에서 낙하 지점을 고르고 장비를 모으세요. 폭풍을 피해 끝까지 살아남으면 승리합니다.
 - **투기장** — 처음부터 장비를 갖추고 좁은 경기장에서 바로 맞붙습니다.
-- **보스 모드** — 보스에게 도전하고 친구와 처치 수와 클리어 시간을 겨뤄 보세요.
-- **어나더 스토리 체험판** — 새로운 마을과 숲을 탐험하며 점프베기를 익혀 보세요. 바닥찍기는 개발 중인 기술로 미리보기에서만 소개합니다.
+- **보스 모드 (Windows)** — 보스에게 도전하고 친구와 처치 수와 클리어 시간을 겨뤄 보세요.
+- **어나더 스토리 체험판 (Windows)** — 새로운 마을과 숲을 탐험하며 점프베기를 익혀 보세요. 바닥찍기는 개발 중인 기술로 미리보기에서만 소개합니다.
 - **통신대전** — 같은 공유기에서는 근거리 통신으로, 인터넷에서는 방장 IP와 숫자 6자리 초대 코드로 친구와 대전하세요.
 
 | 투기장 | 보스 모드 | 어나더 스토리 체험판 |
@@ -53,7 +53,22 @@ Gamemaker19의 「Zelda Battle Royale」을 바탕으로 한글화하고, 폭탄
 - **전 모드 패드 진동 지원** — 진동 기능이 있는 호환 패드에서 피격, 폭발 등 게임 상황에 따라 진동이 달라집니다.
 - **언어** — 한국어·영어 메뉴, 한국어 스토리 대사
 
-## 친구와 함께하는 방법
+<a id="android-install"></a>
+
+## Android 설치 및 실행 방법
+
+Android 8.0 이상 64비트 ARM 휴대폰에서 터치와 게임패드를 지원합니다. 배틀로얄, 투기장(글라디에이터), 폭탄대전과 통신 모드를 즐길 수 있습니다.
+
+1. [Android APK](https://github.com/cksdncksdn83-eng/Zelda-Another-World/releases/download/android-v0.62.6/AnotherWorld-Android-0.62.6.apk)를 다운로드하세요. 파일 앱에서 내려받은 APK를 열고 앱 이름과 출처를 확인한 뒤 설치하세요.
+2. 가로 화면으로 실행하세요. 첫 실행에는 게임 자료를 푸는 시간이 필요합니다. 첫 화면에서 **조작법**을 누르면 터치와 컨트롤러 사용법을 볼 수 있습니다.
+
+개발용 인증서로 서명한 테스트판입니다. 향후 서명이 바뀌면 기존 앱에 덮어쓰는 업데이트가 어려울 수 있습니다. Windows판과 저장 기록은 공유하지 않습니다.
+
+### Android에서 친구와 대전하기
+
+**통신 모드**에서 같은 종목을 고르세요. 같은 Wi-Fi에서는 **근거리 통신**으로 방장 IP를 입력합니다. 인터넷에서는 방장이 **친구 초대**로 방을 열고 IP와 숫자 6자리 코드를 복사해 친구에게 보냅니다. 친구는 **방 참가하기 → 붙여넣기 → 참가**를 누르세요. 방을 열려면 공인 IPv4와 UPnP를 지원하는 공유기가 필요합니다. 이동통신망만으로는 방을 열 수 없습니다.
+
+## Windows에서 친구와 대전하기
 
 **통신 모드**에서 두 사람이 같은 종목을 선택하세요. 배틀로얄, 투기장, 폭탄대전, 보스 기록 경쟁을 지원합니다.
 
