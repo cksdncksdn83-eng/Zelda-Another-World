@@ -17,11 +17,11 @@ Android 8.0 이상 · 64비트 ARM　[설치 방법](#android-install) · [한�
 ## 홍보 영상
 
 <p align="center">
-  <a href="https://youtu.be/ujz1lvZ7vOs"><img src="docs/images/title.webp" width="72%" alt="어나더월드 본편 1분 40초 보기"></a>
-  <a href="https://www.youtube.com/shorts/p6Xf5z-9FOc"><img src="docs/images/shorts.webp" width="22.78%" alt="폭탄대전과 배틀로얄을 담은 35초 쇼츠 보기"></a>
+  <a href="https://youtu.be/ugjq_xFaRno"><img src="docs/images/title.webp" width="72%" alt="어나더월드 본편 1분 40초 보기"></a>
+  <a href="https://www.youtube.com/shorts/qHJsCp-rwWY"><img src="docs/images/shorts.webp" width="22.78%" alt="폭탄대전과 배틀로얄을 담은 35초 쇼츠 보기"></a>
 </p>
 
-**[▶ 본편 보기 (1분 40초)](https://youtu.be/ujz1lvZ7vOs)　·　[▶ 쇼츠 보기 (35초)](https://www.youtube.com/shorts/p6Xf5z-9FOc)**
+**[▶ 본편 보기 (1분 40초)](https://youtu.be/ugjq_xFaRno)　·　[▶ 쇼츠 보기 (35초)](https://www.youtube.com/shorts/qHJsCp-rwWY)**
 
 [게임 화면과 소개 페이지 보기](https://cksdncksdn83-eng.github.io/Zelda-Another-World/)
 
