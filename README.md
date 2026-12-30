@@ -9,7 +9,10 @@ Gamemaker19의 「Zelda Battle Royale」을 바탕으로 한글화하고, 폭탄
 **[⬇ Windows 64비트용 v0.62 베타 빌드 16 다운로드 (ZIP · 약 143 MB)](https://github.com/cksdncksdn83-eng/Zelda-Another-World/releases/download/v0.62-beta/AnotherWorld_v0.62_Beta_Win64.zip)**  
 [릴리스 노트와 파일 확인](https://github.com/cksdncksdn83-eng/Zelda-Another-World/releases/tag/v0.62-beta) · [버그 제보](https://github.com/cksdncksdn83-eng/Zelda-Another-World/issues)
 
-> **통신대전 안내**　통신 모드에서 방장과 참가자 모두 ‘v0.62 Beta · 16’이 표시되는지 확인하세요. 버전이 다르면 같은 ZIP을 받아 업데이트하세요. 별도 서버를 운영한다면 서버도 같은 빌드로 맞춰 주세요.
+**📱 Android판 · 검수 중**  
+검수가 끝나면 이곳과 [공식 홈페이지](https://cksdncksdn83-eng.github.io/Zelda-Another-World/#download)에 APK 다운로드 링크를 올리겠습니다.
+
+> **Windows 통신대전 안내**　통신 모드에서 방장과 참가자 모두 ‘v0.62 Beta · 16’이 표시되는지 확인하세요. 버전이 다르면 같은 ZIP을 받아 업데이트하세요. 별도 서버를 운영한다면 서버도 같은 빌드로 맞춰 주세요.
 
 ## 홍보 영상
 
@@ -39,7 +42,7 @@ Gamemaker19의 「Zelda Battle Royale」을 바탕으로 한글화하고, 폭탄
 | :---: | :---: | :---: |
 | ![투기장 근접전](docs/images/arena.webp) | ![화염을 뿜는 보스](docs/images/boss.webp) | ![숲속 마을 탐험](docs/images/story.webp) |
 
-## 설치 및 실행 방법
+## Windows 설치 및 실행 방법
 
 1. [게임 압축파일](https://github.com/cksdncksdn83-eng/Zelda-Another-World/releases/download/v0.62-beta/AnotherWorld_v0.62_Beta_Win64.zip)을 다운로드합니다. 릴리스 하단에서 선택할 때는 `AnotherWorld_v0.62_Beta_Win64.zip`을 받으세요.
 2. Windows에서 **모두 압축 풀기**를 선택해 새 폴더에 압축을 풉니다.

@@ -105,3 +105,15 @@ details p{padding-top:10px}
 code{font-size:.92em;overflow-wrap:anywhere}
 @media(max-width:760px){.download{margin:18px 0 28px;flex-direction:column;text-align:center;padding:15px;gap:12px;font-size:14px}.get{width:100%;font-size:17px}.download div{line-height:2}}
 @media(prefers-color-scheme:dark){.download{color:#ffedcb;background:#30242d;border-color:#6c5140}.download a:not(.get){color:#ffda91}.get{background:#ffd68e;color:#321c26;box-shadow:0 3px 0 #a97346}.get:hover,.get:focus-visible{background:#fff0ca}details{background:#272535}}
+.download .get,.download>div:first-of-type{flex-shrink:0}
+.android-status{margin-left:auto;padding-left:24px;border-left:1px solid #b990665c;max-width:360px;line-height:1.6}
+.android-status strong{display:flex;align-items:center;gap:7px;margin-bottom:5px;font-size:17px}
+.android-status span{color:#155541;background:#d6efde;padding:2px 9px;border-radius:5px;font-size:13px}
+@media(max-width:980px){
+.download{flex-wrap:wrap}
+.download .android-status{flex-basis:100%;max-width:none;padding:14px 0 0;border-left:0;border-top:1px solid #b990665c;line-height:1.6}
+}
+@media(max-width:760px){
+.download .android-status{flex-basis:auto;width:100%;padding-inline:4px}
+.android-status strong{justify-content:center}
+}
