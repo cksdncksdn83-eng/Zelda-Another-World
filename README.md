@@ -6,7 +6,7 @@ The Legend of Zelda: Another World
 
 Gamemaker19의 「Zelda Battle Royale」을 바탕으로 한글화하고, 폭탄대전과 보스 모드, 새로운 이야기를 더한 비공식 팬메이드 게임입니다.
 
-**[⬇ Windows 64비트용 v0.62 베타 다운로드 (ZIP · 약 147 MB)](https://github.com/cksdncksdn83-eng/Zelda-Another-World/releases/download/v0.62-beta/AnotherWorld_v0.62_Beta_Win64.zip)**  
+**[⬇ Windows 64비트용 v0.62 베타 다운로드 (ZIP · 약 143 MB)](https://github.com/cksdncksdn83-eng/Zelda-Another-World/releases/download/v0.62-beta/AnotherWorld_v0.62_Beta_Win64.zip)**  
 [릴리스 노트와 파일 확인](https://github.com/cksdncksdn83-eng/Zelda-Another-World/releases/tag/v0.62-beta) · [버그 제보](https://github.com/cksdncksdn83-eng/Zelda-Another-World/issues)
 
 > **통신대전 안내**　방장과 참가자 모두 v0.62 베타를 사용하세요. 이전 버전과는 폭탄대전을 함께 할 수 없습니다. 별도 서버를 운영한다면 서버도 업데이트해 주세요.
