@@ -40,7 +40,7 @@ Gamemaker19의 「Zelda Battle Royale」을 바탕으로 한글화하고, 폭탄
 
 | 투기장 | 보스 모드 | 어나더 스토리 체험판 |
 | :---: | :---: | :---: |
-| ![투기장 근접전](docs/images/arena.webp) | ![화염을 뿜는 보스](docs/images/boss.webp) | ![숲속 마을 탐험](docs/images/story.webp) |
+| ![팔각형 투기장에서 벌어지는 전투](docs/images/gladiator.webp) | ![화염을 뿜는 보스](docs/images/boss.webp) | ![숲속 마을 탐험](docs/images/story.webp) |
 
 ## Windows 설치 및 실행 방법
 
