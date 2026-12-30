@@ -77,8 +77,9 @@ Gamemaker19의 「Zelda Battle Royale」을 바탕으로 한글화하고, 폭탄
 - 배틀로얄 기반 게임 — Gamemaker19, [Zelda Battle Royale](https://gamemaker19.github.io/ZeldaBattleRoyale/) · [GitHub](https://github.com/gamemaker19/ZeldaBattleRoyale)
 - 스토리 기반 엔진 — snesrev / elzo_d, [Zelda3](https://github.com/snesrev/zelda3)
 - 그래픽·음악·스킨 — Majora, OOT2D, djvenom, Loeder, ALTTP Randomizer 참여 작가 · [상세 출처](https://gamemaker19.github.io/ZeldaBattleRoyale/credits.html)
-- 한글화 및 추가 기획·제작 — 박군의 게임노트
-- 제작에 사용한 AI 도구 — ChatGPT 아스트라 6.3
+- 기획·제작·한글화 — 박군의 게임노트
+- AI 개발 지원 — Anthropic Claude Opus 5.5
+- AI 개발 지원 — OpenAI GPT-6.3 Astra
 
 소스 코드와 제작 자료를 공개해 주신 개발자 여러분, 베타 테스트에 참여해 주신 분들께 감사드립니다.
 
