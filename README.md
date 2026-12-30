@@ -13,9 +13,14 @@ Gamemaker19의 「Zelda Battle Royale」을 바탕으로 한글화하고, 폭탄
 
 ## 홍보 영상
 
-[![젤다의전설 어나더월드 홍보 영상 재생](docs/images/title.webp)](https://youtu.be/ujz1lvZ7vOs)
+<p align="center">
+  <a href="https://youtu.be/ujz1lvZ7vOs"><img src="docs/images/title.webp" width="72%" alt="어나더월드 본편 1분 40초 보기"></a>
+  <a href="https://www.youtube.com/shorts/p6Xf5z-9FOc"><img src="docs/images/shorts.webp" width="22.78%" alt="폭탄대전과 배틀로얄을 담은 35초 쇼츠 보기"></a>
+</p>
 
-[▶ YouTube에서 홍보 영상 보기](https://youtu.be/ujz1lvZ7vOs) · [게임 화면과 소개 페이지 보기](https://cksdncksdn83-eng.github.io/Zelda-Another-World/)
+**[▶ 본편 보기 (1분 40초)](https://youtu.be/ujz1lvZ7vOs)　·　[▶ 쇼츠 보기 (35초)](https://www.youtube.com/shorts/p6Xf5z-9FOc)**
+
+[게임 화면과 소개 페이지 보기](https://cksdncksdn83-eng.github.io/Zelda-Another-World/)
 
 ## 주요 게임 모드
 
