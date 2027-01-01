@@ -9,7 +9,7 @@ Gamemaker19의 「Zelda Battle Royale」을 바탕으로 한글화하고, 폭탄
 **[⬇ Windows 64비트용 v0.65 다운로드 (ZIP · 약 144 MB)](https://github.com/cksdncksdn83-eng/Zelda-Another-World/releases/download/v0.65/AnotherWorld_v0.65_Win64.zip)**  
 [릴리스 노트와 파일 확인](https://github.com/cksdncksdn83-eng/Zelda-Another-World/releases/tag/v0.65) · [버그 제보](https://github.com/cksdncksdn83-eng/Zelda-Another-World/issues)
 
-**[⬇ Android 0.65 빌드 21 다운로드 (APK · 약 98 MB)](https://github.com/cksdncksdn83-eng/Zelda-Another-World/releases/download/android-v0.65/AnotherWorld-Android-0.65.apk)**  
+**[⬇ Android 0.65 빌드 22 다운로드 (APK · 약 98 MB)](https://github.com/cksdncksdn83-eng/Zelda-Another-World/releases/download/android-v0.65/AnotherWorld-Android-0.65.apk)**  
 Android 8.0 이상 · 64비트 ARM　[설치 방법](#android-install) · [한국어 조작법](https://github.com/cksdncksdn83-eng/Zelda-Another-World/releases/download/android-v0.65/AnotherWorld-Android-0.65-controls-ko.txt) · [릴리스 노트](https://github.com/cksdncksdn83-eng/Zelda-Another-World/releases/tag/android-v0.65)
 
 > **PC와 Android에서 함께 플레이하세요.** 두 기기를 최신 0.65로 업데이트하고 [친구 초대](#android-invite)에서 숫자 6자리만 공유하면 됩니다.
@@ -67,7 +67,7 @@ Android 8.0 이상 64비트 ARM 휴대폰에서 터치와 게임패드를 지원
 <a id="android-invite"></a>
 ## PC와 Android에서 친구 초대하기
 
-Windows 0.65와 Android 0.65 빌드 21에서 **배틀로얄·투기장(글라디에이터)·폭탄대전**을 함께 즐길 수 있습니다.
+Windows 0.65와 Android 0.65 빌드 22에서 **배틀로얄·투기장(글라디에이터)·폭탄대전**을 함께 즐길 수 있습니다.
 
 1. 두 사람 모두 **통신 모드**에서 같은 게임을 고르고 **친구 초대**를 선택하세요.
 2. 방장은 **방 만들기**에서 연결 방식을 선택한 뒤 대기실 위쪽의 숫자 6자리를 알려 주세요. PC에서는 `Ctrl+C`로, Android에서는 번호를 눌러 복사할 수 있습니다.
@@ -91,9 +91,9 @@ Windows 전용 보스 기록 경쟁은 인터넷 초대 시 방장 IP와 코드�
 
 PC에서 자동 연결, 근거리 통신 또는 IP 직접 입력으로 방을 열면 Windows가 `LanAccess.exe` 실행 승인을 요청할 수 있습니다. 승인 시 현재 네트워크에서 게임에 필요한 포트에 임시 방화벽 규칙이 추가됩니다. 신뢰하는 네트워크에서만 방을 여세요.
 
-Android 빌드 21은 폭탄대전의 시작과 재시작 대기 시간을 줄이고, 6자리 친구 초대 연결을 개선했습니다.
+Android 빌드 22는 배틀로얄 이동 중 배경 떨림과 갈라짐을 줄였습니다. 일부 화면 비율에서 게임 화면이 늘어나던 문제도 수정했습니다.
 
-[Android 0.65 빌드 21 업데이트 내역](https://github.com/cksdncksdn83-eng/Zelda-Another-World/releases/download/android-v0.65/AnotherWorld-Android-0.65-update-ko.txt)
+[Android 0.65 빌드 22 업데이트 내역](https://github.com/cksdncksdn83-eng/Zelda-Another-World/releases/download/android-v0.65/AnotherWorld-Android-0.65-update-ko.txt)
 
 ## 주의사항
 
