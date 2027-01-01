@@ -6,13 +6,13 @@ The Legend of Zelda: Another World
 
 Gamemaker19의 「Zelda Battle Royale」을 바탕으로 한글화하고, 폭탄대전과 보스 모드, 새로운 이야기를 더한 비공식 팬메이드 게임입니다.
 
-**[⬇ Windows 64비트용 v0.62 베타 빌드 16 다운로드 (ZIP · 약 143 MB)](https://github.com/cksdncksdn83-eng/Zelda-Another-World/releases/download/v0.62-beta/AnotherWorld_v0.62_Beta_Win64.zip)**  
-[릴리스 노트와 파일 확인](https://github.com/cksdncksdn83-eng/Zelda-Another-World/releases/tag/v0.62-beta) · [버그 제보](https://github.com/cksdncksdn83-eng/Zelda-Another-World/issues)
+**[⬇ Windows 64비트용 v0.65 다운로드 (ZIP · 약 144 MB)](https://github.com/cksdncksdn83-eng/Zelda-Another-World/releases/download/v0.65/AnotherWorld_v0.65_Win64.zip)**  
+[릴리스 노트와 파일 확인](https://github.com/cksdncksdn83-eng/Zelda-Another-World/releases/tag/v0.65) · [버그 제보](https://github.com/cksdncksdn83-eng/Zelda-Another-World/issues)
 
-**[⬇ Android 0.65 테스트판 다운로드 (APK · 약 98 MB)](https://github.com/cksdncksdn83-eng/Zelda-Another-World/releases/download/android-v0.65/AnotherWorld-Android-0.65.apk)**  
+**[⬇ Android 0.65 빌드 15 다운로드 (APK · 약 98 MB)](https://github.com/cksdncksdn83-eng/Zelda-Another-World/releases/download/android-v0.65/AnotherWorld-Android-0.65.apk)**  
 Android 8.0 이상 · 64비트 ARM　[설치 방법](#android-install) · [한국어 조작법](https://github.com/cksdncksdn83-eng/Zelda-Another-World/releases/download/android-v0.65/AnotherWorld-Android-0.65-controls-ko.txt) · [릴리스 노트](https://github.com/cksdncksdn83-eng/Zelda-Another-World/releases/tag/android-v0.65)
 
-> **Android 0.65 새 기능**　[번호 초대](#android-invite)에서 숫자 6자리만 공유해 친구와 대전하세요. Windows 0.65는 개발 중이며 현재 PC 다운로드는 v0.62 베타 빌드 16입니다.
+> **PC와 Android에서 함께 플레이하세요.** 두 기기를 최신 0.65로 업데이트하고 [친구 초대](#android-invite)에서 숫자 6자리만 공유하면 됩니다.
 
 ## 홍보 영상
 
@@ -36,7 +36,7 @@ Android 8.0 이상 · 64비트 ARM　[설치 방법](#android-install) · [한�
 - **투기장** — 처음부터 장비를 갖추고 좁은 경기장에서 바로 맞붙습니다.
 - **보스 모드 (Windows)** — 보스에게 도전하고 친구와 처치 수와 클리어 시간을 겨뤄 보세요.
 - **어나더 스토리 체험판 (Windows)** — 새로운 마을과 숲을 탐험하며 점프베기를 익혀 보세요. 바닥찍기는 개발 중인 기술로 미리보기에서만 소개합니다.
-- **통신대전** — Android 0.65끼리는 번호 초대로, 기존 PC와는 친구 초대 또는 근거리 통신으로 함께 플레이하세요.
+- **통신대전** — PC와 Android에서 6자리 초대번호로 친구와 대전하세요. 같은 공유기에서는 열린 방을 자동으로 검색합니다.
 
 | 투기장 | 보스 모드 | 어나더 스토리 체험판 |
 | :---: | :---: | :---: |
@@ -44,7 +44,7 @@ Android 8.0 이상 · 64비트 ARM　[설치 방법](#android-install) · [한�
 
 ## Windows 설치 및 실행 방법
 
-1. [게임 압축파일](https://github.com/cksdncksdn83-eng/Zelda-Another-World/releases/download/v0.62-beta/AnotherWorld_v0.62_Beta_Win64.zip)을 다운로드합니다. 릴리스 하단에서 선택할 때는 `AnotherWorld_v0.62_Beta_Win64.zip`을 받으세요.
+1. [게임 압축파일](https://github.com/cksdncksdn83-eng/Zelda-Another-World/releases/download/v0.65/AnotherWorld_v0.65_Win64.zip)을 다운로드합니다. 릴리스 하단에서 선택할 때는 `AnotherWorld_v0.65_Win64.zip`을 받으세요.
 2. Windows에서 **모두 압축 풀기**를 선택해 새 폴더에 압축을 풉니다.
 3. `Data` 폴더 옆에 있는 **Another World.exe**를 실행합니다. 필요한 .NET 10 런타임은 포함되어 있습니다.
 
@@ -65,43 +65,29 @@ Android 8.0 이상 64비트 ARM 휴대폰에서 터치와 게임패드를 지원
 개발용 인증서로 서명한 테스트판입니다. 향후 서명이 바뀌면 기존 앱에 덮어쓰는 업데이트가 어려울 수 있습니다. Windows판과 저장 기록은 공유하지 않습니다.
 
 <a id="android-invite"></a>
-### Android 0.65에서 번호로 초대하기
+## PC와 Android에서 친구 초대하기
 
-1. 두 사람 모두 **통신 모드**에서 같은 게임을 고르고 **번호 초대** 탭을 여세요.
-2. 방장은 **방 만들기**를 누르고 대기실 위쪽의 숫자 6자리를 친구에게 알려 주세요.
-3. 친구는 **방 참가하기**에서 맨 앞의 0까지 모두 입력하고 **참가**를 누르세요.
+Windows 0.65와 Android 0.65 빌드 15에서 **배틀로얄·투기장(글라디에이터)·폭탄대전**을 함께 즐길 수 있습니다.
 
-Android 0.65끼리 Wi-Fi·LTE·5G에서 이용할 수 있습니다. Firebase로 접속 정보를 교환한 뒤 기기끼리 직접 연결하므로 상대에게 IP가 보입니다. 번호는 아는 친구에게만 공유하세요. 직접 연결이 제한되면 다른 Wi-Fi나 근거리 통신을 이용하세요.
+1. 두 사람 모두 **통신 모드**에서 같은 게임을 고르고 **친구 초대**를 선택하세요.
+2. 방장은 **방 만들기**를 누르고 대기실 위쪽의 숫자 6자리를 알려 주세요. PC에서는 `Ctrl+C`로, Android에서는 번호를 눌러 복사할 수 있습니다.
+3. 친구는 **방 참가하기**에서 맨 앞의 0까지 입력하고 PC에서는 `Enter`, Android에서는 **참가**를 누르세요. 폭탄대전은 참가자가 준비한 뒤 방장이 시작합니다.
 
-기존 PC·스위치와 대전할 때는 양쪽에서 아래 두 방식 중 같은 것을 선택하세요. 통신 버전은 0.62-beta.16입니다.
-
-- **근거리 통신** — 같은 Wi-Fi에서 방을 검색하거나 방장의 내부 IP로 참가하세요.
-- **친구 초대** — 방장이 게임 종류, IP와 코드를 함께 복사해 보내면 친구는 **방 참가하기 → 붙여넣기 → 참가**를 누르세요. 이 방식으로 방을 열려면 공인 IPv4와 UPnP를 지원하는 공유기가 필요합니다.
-
-[Android 0.65 업데이트 내역 다운로드](https://github.com/cksdncksdn83-eng/Zelda-Another-World/releases/download/android-v0.65/AnotherWorld-Android-0.65-update-ko.txt)
-
-## Windows에서 친구와 대전하기
-
-**통신 모드**에서 두 사람이 같은 종목을 선택하세요. 배틀로얄, 투기장, 폭탄대전, 보스 기록 경쟁을 지원합니다.
-
-**방장 안내**　Windows 네트워크가 공용 또는 개인으로 설정돼 있어도 방을 열 수 있습니다. 집처럼 신뢰하는 네트워크에서만 열어 주세요. 연결된 네트워크가 바뀌면 방을 다시 여세요. 방장이 승인하면 현재 네트워크에서 게임에 필요한 포트에만 임시 방화벽 규칙을 추가합니다. Windows 네트워크 유형은 바뀌지 않습니다.
+인터넷과 Firebase를 통해 접속 정보를 교환한 뒤 두 기기가 직접 연결되어 상대방에게 IP가 보입니다. 번호는 아는 친구에게만 알려 주세요. 통신사나 공유기가 직접 연결을 제한하면 다른 네트워크를 이용하세요.
 
 ### 같은 공유기에서 근거리 통신
 
-1. 두 사람 모두 좌우 방향키로 **근거리 통신** 탭을 선택합니다.
-2. 방장은 **방 만들기 → 승인하고 열기**를 선택하고 Windows에서 `LanAccess.exe` 실행을 승인합니다.
-3. 친구는 **방 참가하기**에서 대기실에 표시된 방장의 내부 IPv4 주소만 입력합니다. 초대 코드는 필요 없습니다.
-4. 폭탄대전은 참가자가 준비를 마치면 방장이 시작합니다.
+같은 공유기에 연결한 뒤 **근거리 통신**을 선택하세요. 방장이 방을 열면 친구는 **방 참가하기**에서 자동으로 검색된 방을 고릅니다. 초대번호는 필요 없습니다. 방이 보이지 않으면 **다시 검색**을 누르세요.
 
-근거리 통신은 같은 서브넷에서만 접속할 수 있으며 별도 서버가 필요 없습니다.
+### IP 직접 입력
 
-### 인터넷으로 친구 초대
+**설정 → 고급 설정 → IP 직접 입력**을 켜면 친구 초대에서 기존 방식도 선택할 수 있습니다. 양쪽 모두 **IP 직접 입력**을 선택하고 방장 IP와 6자리 코드를 함께 사용하세요. 이 방식으로 방을 열려면 공인 IPv4와 UPnP 공유기가 필요합니다. 근거리 통신에서는 방장의 내부 IP만 입력하면 됩니다.
 
-1. 기본 탭인 **친구 초대**에서 방장은 **방 만들기**를 선택합니다. Windows에서 요청하면 `LanAccess.exe` 실행을 승인하세요. 서버가 자동으로 시작됩니다.
-2. 방장은 대기실에서 `Ctrl+C` 또는 Xbox 패드의 `RB`로 **공인 IPv4 주소와 숫자 6자리 초대 코드**를 함께 복사해 신뢰하는 친구에게만 보내세요.
-3. 친구는 **방 참가하기**에서 받은 내용을 `Ctrl+V`로 붙여넣고 `Enter`를 누릅니다. 직접 입력할 때는 IP를 먼저 입력하고 코드 맨 앞의 0도 빠뜨리지 마세요.
+Windows 전용 보스 기록 경쟁은 인터넷 초대 시 방장 IP와 코드가 모두 필요합니다. 별도 서버를 운영한다면 서버도 함께 업데이트하세요.
 
-자동 설정에는 외부에서 접속 가능한 공인 IPv4와 임시 포트 매핑을 지원하는 UPnP 공유기가 필요합니다. 방을 닫으면 게임이 임시 설정 해제를 요청합니다. **설정 → 별도 서버 설정**은 직접 서버를 운영할 때만 사용하세요.
+PC에서 근거리 통신이나 IP 직접 입력으로 방을 열면 Windows가 `LanAccess.exe` 실행 승인을 요청할 수 있습니다. 승인 시 현재 네트워크에서 게임에 필요한 포트에 임시 방화벽 규칙이 추가됩니다. 신뢰하는 네트워크에서만 방을 여세요.
+
+[Android 0.65 빌드 15 업데이트 내역](https://github.com/cksdncksdn83-eng/Zelda-Another-World/releases/download/android-v0.65/AnotherWorld-Android-0.65-update-ko.txt)
 
 ## 주의사항
 
